@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "version": "0.5-telegram",
+  "counts": {
+    "weapons": 441,
+    "stickers": 479,
+    "weapon_types": 11
+  },
+  "packs": [
+    {
+      "file": "app.zip",
+      "size": 48292,
+      "sha256": "dc4d40c440be4e199670b93bd79a48852df70f20438e3b256fa92646bc22ffdb"
+    },
+    {
+      "file": "weapon-desert-eagle.zip",
+      "size": 5354740,
+      "sha256": "33dd22425f76449556d849353b10624ef657112105a8278c61422e7861cba407"
+    },
+    {
+      "file": "weapon-dual-berettas.zip",
+      "size": 3192227,
+      "sha256": "3b3e36ab724ed68e9fdd209d319604e05261995849b45c037f122a1310f1433d"
+    },
+    {
+      "file": "weapon-f-s-five-seven.zip",
+      "size": 5077100,
+      "sha256": "940da75a7386a7fd73b0254b7795d02ac6c00b994b89873aa08ac7dc10c93eb8"
+    },
+    {
+      "file": "weapon-g22.zip",
+      "size": 4624520,
+      "sha256": "e2b3ee3d6e8ad74cf5f2132747293926a35fa5d014371e66764237cb8e912d7c"
+    },
+    {
+      "file": "weapon-mac10.zip",
+      "size": 6405204,
+      "sha256": "6c1d73da1960ed2d2bb37d2ef22c3637b0a19cdcf0bfc514303620ee8ef23669"
+    },
+    {
+      "file": "weapon-mp5.zip",
+      "size": 5713669,
+      "sha256": "c6eecee8261f4f2cdbf1814385bf57b3c9472d831dfd85bc568830d69422b337"
+    },
+    {
+      "file": "weapon-mp7.zip",
+      "size": 9441322,
+      "sha256": "7b133222b78a11423cee849d0e92dfe6c5ec43dbd1885934a3ec9e3743dc82e9"
+    },
+    {
+      "file": "weapon-p350.zip",
+      "size": 5087468,
+      "sha256": "adad663b2815e9070129733bcc3ba94e093adc898fe17cded2252d6b40854d6a"
+    },
+    {
+      "file": "weapon-tec-9.zip",
+      "size": 3797162,
+      "sha256": "cbf8b77e84dc9881d7094b1e4dab0dda40fae94f68aa513009fe9addf03439a5"
+    },
+    {
+      "file": "weapon-ump45.zip",
+      "size": 8800980,
+      "sha256": "f1d811928a184784915fd4702ee1666f5c4604f1ea02c647205a1f0d48c7c756"
+    },
+    {
+      "file": "weapon-usp.zip",
+      "size": 4620698,
+      "sha256": "d98facf14075d845c57f771ad9a2719a4036b4e9b9d9a9c87e67a876591b468c"
+    },
+    {
+      "file": "stickers-01.zip",
+      "size": 8022865,
+      "sha256": "f3512572220d66227249bf873800a91b55b8d97d8aac266c7ae3abc56725b2e3"
+    },
+    {
+      "file": "stickers-02.zip",
+      "size": 7626120,
+      "sha256": "9b59d05c73196ffff4fb9750515c2b7f86fd514ebea107bca5dfe6784f74be44"
+    },
+    {
+      "file": "stickers-03.zip",
+      "size": 7653151,
+      "sha256": "9a611b7c78a60b67f466ebd15fc6fa7f8ad5676d73b08a63975ea3a409ff367a"
+    },
+    {
+      "file": "stickers-04.zip",
+      "size": 7320927,
+      "sha256": "8236930de40fe420f01a39bd6b1ab2248483ad61349d73428bb4f5516f917c4c"
+    },
+    {
+      "file": "stickers-05.zip",
+      "size": 5675397,
+      "sha256": "d34a4fad79ffdb777993240f1096586502760f089a77b800579673c37ab32754"
+    }
+  ]
+}

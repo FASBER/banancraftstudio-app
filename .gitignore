@@ -1,0 +1,3 @@
+/dist/
+/.build-tmp/
+__pycache__/
