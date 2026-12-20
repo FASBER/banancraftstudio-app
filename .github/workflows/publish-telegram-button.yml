@@ -1,0 +1,51 @@
+name: Опубликовать кнопку в Telegram
+on:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: telegram-channel-button
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send channel post
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, re, urllib.request, urllib.error
+          token = os.environ.get('BOT_TOKEN', '').strip()
+          if not re.fullmatch(r'\d+:[A-Za-z0-9_-]+', token):
+              sys.exit('Set TELEGRAM_BOT_TOKEN in Actions secrets first.')
+          def call(method, payload):
+              request = urllib.request.Request(
+                  'https://api.telegram.org/bot' + token + '/' + method,
+                  data=json.dumps(payload, ensure_ascii=False).encode('utf-8'),
+                  headers={'Content-Type': 'application/json'},
+                  method='POST')
+              try:
+                  with urllib.request.urlopen(request, timeout=25) as response:
+                      result = json.load(response)
+              except urllib.error.HTTPError as error:
+                  sys.exit(f'Telegram rejected {method}: HTTP {error.code}. Check bot token and channel posting permissions.')
+              except Exception:
+                  sys.exit(f'{method}: request failed. Check the channel before retrying.')
+              if not result.get('ok'):
+                  sys.exit(f'Telegram rejected {method}. Check token and permissions.')
+              return result['result']
+          bot = call('getMe', {})
+          if bot.get('username', '').lower() != 'banancraftstudiobot':
+              sys.exit('Wrong bot token: expected @BananCraftStudioBot.')
+          post = call('sendMessage', {
+              'chat_id': '@banancraftstudio',
+              'text': '🍌 <b>BANAN Craft Studio</b>\n\nСоздавай свои крафты Standoff 2 прямо в Telegram!\n\n🔫 11 видов оружия и 441 вариант скинов\n🎨 479 наклеек\n📐 Свободное размещение, масштаб и поворот\n💾 Сохранение крафтов\n\nНажми кнопку ниже, чтобы запустить приложение.\n\nНеофициальный фан-проект Standoff 2.',
+              'parse_mode': 'HTML',
+              'reply_markup': {'inline_keyboard': [[{
+                  'text': '🎮 Открыть приложение',
+                  'url': 'https://t.me/BananCraftStudioBot?startapp'
+              }]]}
+          })
+          print('Post published: https://t.me/banancraftstudio/' + str(post['message_id']))
+          PY
