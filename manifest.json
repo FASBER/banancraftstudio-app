@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "0.5-telegram",
+  "version": "0.5.1-telegram",
   "counts": {
     "weapons": 441,
     "stickers": 479,
@@ -9,8 +9,8 @@
   "packs": [
     {
       "file": "app.zip",
-      "size": 48292,
-      "sha256": "dc4d40c440be4e199670b93bd79a48852df70f20438e3b256fa92646bc22ffdb"
+      "size": 46653,
+      "sha256": "f997c0a16745decdeaf0b32eee59a0c896acd1662375ecac2651dce06b4aa5ac"
     },
     {
       "file": "weapon-desert-eagle.zip",
@@ -69,28 +69,28 @@
     },
     {
       "file": "stickers-01.zip",
-      "size": 8022865,
-      "sha256": "f3512572220d66227249bf873800a91b55b8d97d8aac266c7ae3abc56725b2e3"
+      "size": 7285135,
+      "sha256": "bb7eb6a375e8d126ed20e5673ebb8517a486d754f4fd4076360dacd7c90441f2"
     },
     {
       "file": "stickers-02.zip",
-      "size": 7626120,
-      "sha256": "9b59d05c73196ffff4fb9750515c2b7f86fd514ebea107bca5dfe6784f74be44"
+      "size": 7110169,
+      "sha256": "9731c4363cb46393c41d28149fa727f0b8c00b9c7f0caa9e08876abc57215025"
     },
     {
       "file": "stickers-03.zip",
-      "size": 7653151,
-      "sha256": "9a611b7c78a60b67f466ebd15fc6fa7f8ad5676d73b08a63975ea3a409ff367a"
+      "size": 7226367,
+      "sha256": "d803b2c23cfa57de0a7ef934e4a2e64a4c90c38dbcf5857c55af5f8220d1a6da"
     },
     {
       "file": "stickers-04.zip",
-      "size": 7320927,
-      "sha256": "8236930de40fe420f01a39bd6b1ab2248483ad61349d73428bb4f5516f917c4c"
+      "size": 6838003,
+      "sha256": "6f0e6e9018089012e1323c7d9d7dc460e710a38fbe6a3182e352e7a9bab5a0b5"
     },
     {
       "file": "stickers-05.zip",
-      "size": 5675397,
-      "sha256": "d34a4fad79ffdb777993240f1096586502760f089a77b800579673c37ab32754"
+      "size": 5172917,
+      "sha256": "098207de73ba49fd969bc0dfa192aa8025835ab7a2334abdf036eda818d318f8"
     }
   ]
 }
